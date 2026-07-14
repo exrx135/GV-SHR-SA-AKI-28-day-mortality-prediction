@@ -1,0 +1,75 @@
+{
+  "groups": {
+    "baseline": [
+      "admission_age",
+      "los_before_icu",
+      "charlson_comorbidity_index"
+    ],
+    "glycemia": [
+      "first_hba1c_hosp",
+      "gv",
+      "shr"
+    ],
+    "vitals": [
+      "avg_resp_rate",
+      "avg_heart_rate",
+      "avg_spo2"
+    ],
+    "hematology": [
+      "avg_mchc",
+      "avg_rdw",
+      "avg_wbc"
+    ],
+    "chemistry": [
+      "avg_bun",
+      "avg_creatinine",
+      "avg_bicarbonate"
+    ]
+  },
+  "steps": {
+    "admission_age": 0.1,
+    "los_before_icu": 0.1,
+    "charlson_comorbidity_index": 1.0,
+    "first_hba1c_hosp": 0.1,
+    "gv": 0.001,
+    "shr": 0.001,
+    "avg_resp_rate": 0.1,
+    "avg_heart_rate": 0.1,
+    "avg_spo2": 0.1,
+    "avg_mchc": 0.1,
+    "avg_rdw": 0.1,
+    "avg_wbc": 0.1,
+    "avg_bun": 0.1,
+    "avg_creatinine": 0.01,
+    "avg_bicarbonate": 0.1
+  },
+  "formats": {
+    "charlson_comorbidity_index": "%.0f",
+    "avg_creatinine": "%.2f",
+    "gv": "%.3f",
+    "shr": "%.3f"
+  },
+  "limits": {
+    "gv": {
+      "min": 0.0,
+      "max": 1.0
+    }
+  },
+  "units": {
+    "avg_resp_rate": "breaths/min",
+    "gv": "ratio (0–1)",
+    "los_before_icu": "hours",
+    "avg_mchc": "g/dL",
+    "first_hba1c_hosp": "%",
+    "avg_rdw": "%",
+    "avg_bun": "mg/dL",
+    "avg_wbc": "K/uL",
+    "charlson_comorbidity_index": "points",
+    "admission_age": "years",
+    "avg_heart_rate": "beats/min",
+    "avg_creatinine": "mg/dL",
+    "avg_spo2": "%",
+    "avg_bicarbonate": "mEq/L",
+    "shr": "ratio"
+  }
+}
